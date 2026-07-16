@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-mergeDebugResources-54:/layout/activity_gallery_detail.xml",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/layout/activity_gallery_detail.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-mergeDebugResources-54:/layout/item_gallery.xml",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/layout/item_gallery.xml"
+    },
+    {
+        "merged": "org.remgodcatcher.cosplaydownloader.app-mergeDebugResources-54:/layout/fragment_browse.xml",
+        "source": "org.remgodcatcher.cosplaydownloader.app-main-57:/layout/fragment_browse.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-mergeDebugResources-54:/layout/item_download.xml",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/layout/item_download.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-mergeDebugResources-54:/layout/item_section_header.xml",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/layout/item_section_header.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-mergeDebugResources-54:/layout/fragment_browse.xml",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/layout/fragment_browse.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-mergeDebugResources-54:/layout/activity_main.xml",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-mergeDebugResources-54:/layout/fragment_downloads.xml",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/layout/fragment_downloads.xml"
+    }
+]

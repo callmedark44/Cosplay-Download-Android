@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-merged_res-55:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-merged_res-55:/drawable_ic_download.xml.flat",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/drawable/ic_download.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-merged_res-55:/layout_item_section_header.xml.flat",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/layout/item_section_header.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-merged_res-55:/drawable_gradient_overlay.xml.flat",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/drawable/gradient_overlay.xml"
+    },
+    {
+        "merged": "org.remgodcatcher.cosplaydownloader.app-merged_res-55:/layout_fragment_browse.xml.flat",
+        "source": "org.remgodcatcher.cosplaydownloader.app-main-57:/layout/fragment_browse.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-merged_res-55:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-merged_res-55:/layout_activity_gallery_detail.xml.flat",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/layout/activity_gallery_detail.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-merged_res-55:/layout_fragment_browse.xml.flat",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/layout/fragment_browse.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-merged_res-55:/drawable_ic_launcher.xml.flat",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-merged_res-55:/layout_item_gallery.xml.flat",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/layout/item_gallery.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-merged_res-55:/layout_fragment_downloads.xml.flat",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/layout/fragment_downloads.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-merged_res-55:/drawable_ic_launcher_background.xml.flat",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-merged_res-55:/drawable_edit_text_box.xml.flat",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/drawable/edit_text_box.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-merged_res-55:/layout_activity_main.xml.flat",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-merged_res-55:/menu_bottom_nav_menu.xml.flat",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-merged_res-55:/navigation_nav_graph.xml.flat",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-merged_res-55:/drawable_badge_background.xml.flat",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/drawable/badge_background.xml"
+    },
+    {
+        "merged": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-merged_res-55:/layout_item_download.xml.flat",
+        "source": "/home/hanekawa/.gradle/daemon/8.5/org.remgodcatcher.cosplaydownloader.app-main-57:/layout/item_download.xml"
+    }
+]

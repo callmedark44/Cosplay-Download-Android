@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_browse"
+        android:icon="@android:drawable/ic_menu_gallery"
+        android:title="Browse" />
+    <item
+        android:id="@+id/navigation_downloads"
+        android:icon="@drawable/ic_download"
+        android:title="Downloads" />
+</menu>
