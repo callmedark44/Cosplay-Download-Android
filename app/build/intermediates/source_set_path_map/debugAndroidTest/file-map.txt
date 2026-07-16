@@ -1,4 +1,0 @@
-org.remgodcatcher.cosplaydownloader.test.app-androidTest-0 /home/hanekawa/RemGodCatcher/android/app/build/generated/res/resValues/androidTest/debug
-org.remgodcatcher.cosplaydownloader.test.app-mergeDebugAndroidTestResources-1 /home/hanekawa/RemGodCatcher/android/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
-org.remgodcatcher.cosplaydownloader.test.app-mergeDebugAndroidTestResources-2 /home/hanekawa/RemGodCatcher/android/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
-org.remgodcatcher.cosplaydownloader.test.app-merged_res-3 /home/hanekawa/RemGodCatcher/android/app/build/intermediates/merged_res/debugAndroidTest
